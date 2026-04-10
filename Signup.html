@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign Up - The Editorial</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="auth-container">
+    <div class="auth-image-side">
+      <div class="auth-image-content">
+        <img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Creative collaboration" class="auth-image" />
+        <div class="auth-image-overlay">
+          <h3>Join The Editorial</h3>
+          <p>Connect with top talent and grow your professional network</p>
+        </div>
+      </div>
+    </div>
+    <div class="auth-form-side">
+    <div class="auth-card">
+      <!-- Logo -->
+      <div class="auth-logo">
+        <h1><a href="hello.html">The Editorial</a></h1>
+      </div>
+
+      <h2>Join The Editorial</h2>
+      <p>Create your account and connect with top architectural talent</p>
+
+      <form class="auth-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="John" required />
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="Doe" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="you@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" placeholder="Create a strong password" required />
+        </div>
+
+        <div class="form-group">
+          <label>Confirm Password</label>
+          <input type="password" placeholder="Confirm your password" required />
+        </div>
+
+        <div class="form-options">
+          <label class="checkbox">
+            <input type="checkbox" required />
+            I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+          </label>
+        </div>
+
+        <button type="submit" class="btn-primary">Create Account</button>
+      </form>
+
+      <div class="auth-divider">
+        <span>OR</span>
+      </div>
+
+      <button class="btn-google">
+        <span>Continue with Google</span>
+      </button>
+
+      <p class="auth-switch">
+        Already have an account? 
+        <a href="login.html">Sign in</a>
+      </p>
+    </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
